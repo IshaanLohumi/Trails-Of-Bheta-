@@ -1,0 +1,27 @@
+@import "tailwindcss";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0f19;
+    font-family: system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+}
+/* ==========================================
+   KEN BURNS EFFECT
+   ========================================== */
+   @keyframes kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.08) translate(-0.5%, -0.5%);
+  }
+}
+
+.animate-kenburns {
+  animation: kenburns 6s ease-out forwards;
+}
